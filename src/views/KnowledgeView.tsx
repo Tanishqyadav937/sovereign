@@ -357,7 +357,7 @@ export const KnowledgeView: React.FC = () => {
                   padding: '1rem',
                   textAlign: 'center'
                 }}>
-                  <ImageIcon size={48} color="#D97B2E" />
+                  <ImageIcon size={48} color="#2A5CE0" />
                   <div style={{ fontSize: '0.9rem', fontWeight: 600, marginTop: '0.75rem', color: '#F4EFEA' }}>
                     [Original Scanned PDF Blueprint Page 14]
                   </div>
@@ -382,7 +382,7 @@ export const KnowledgeView: React.FC = () => {
                 </div>
 
                 <p style={{ fontSize: '0.78rem', color: 'var(--text-muted)', marginBottom: '1rem' }}>
-                  Fields with <span style={{ color: 'var(--color-olive)', fontWeight: 700 }}>Olive underline</span> are high-confidence (&gt;98%). Fields with <span style={{ color: 'var(--color-terracotta)', fontWeight: 700 }}>Terracotta underline</span> indicate low-confidence requiring engineer verification.
+                  Fields marked <span style={{ color: 'var(--color-olive)', fontWeight: 700 }}>high-confidence</span> exceed 98% OCR accuracy. Fields marked <span style={{ color: 'var(--color-terracotta)', fontWeight: 700 }}>low-confidence</span> require engineer verification.
                 </p>
 
                 <div style={{ display: 'flex', flexDirection: 'column', gap: '0.85rem' }}>
@@ -393,14 +393,18 @@ export const KnowledgeView: React.FC = () => {
                         padding: '0.85rem 1rem',
                         borderRadius: 'var(--radius-md)',
                         backgroundColor: 'var(--surface-card)',
-                        borderLeft: `4px solid ${f.status === 'high' ? 'var(--color-olive)' : 'var(--color-terracotta)'}`,
-                        borderTop: '1px solid var(--border-subtle)',
-                        borderRight: '1px solid var(--border-subtle)',
-                        borderBottom: '1px solid var(--border-subtle)'
+                        border: '1px solid var(--border-subtle)'
                       }}
                     >
                       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
-                        <span style={{ fontSize: '0.8rem', fontWeight: 600, color: 'var(--text-muted)' }}>
+                        <span style={{ display: 'inline-flex', alignItems: 'center', gap: '0.45rem', fontSize: '0.8rem', fontWeight: 600, color: 'var(--text-muted)' }}>
+                          <span style={{
+                            width: '6px',
+                            height: '6px',
+                            borderRadius: '50%',
+                            backgroundColor: f.status === 'high' ? 'var(--color-olive)' : 'var(--color-terracotta)',
+                            flexShrink: 0
+                          }} />
                           {f.field}
                         </span>
                         <span className={`chip ${f.status === 'high' ? 'chip-olive' : 'chip-terracotta'}`} style={{ fontSize: '0.65rem' }}>

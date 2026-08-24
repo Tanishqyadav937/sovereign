@@ -87,7 +87,7 @@ export const HumanApprovalCard: React.FC<HumanApprovalCardProps> = ({
       borderRadius: 'var(--radius-lg)',
       padding: '1.1rem 1.25rem',
       margin: '1.25rem 0',
-      boxShadow: '0 4px 20px rgba(168, 70, 47, 0.15)',
+      boxShadow: '0 4px 20px rgba(179, 38, 30, 0.12)',
       transition: 'all 200ms ease'
     }}>
       {/* Card Header */}
@@ -180,7 +180,7 @@ export const HumanApprovalCard: React.FC<HumanApprovalCardProps> = ({
             justifyContent: 'space-between',
             marginTop: '1rem',
             paddingTop: '0.75rem',
-            borderTop: '1px solid rgba(168, 70, 47, 0.2)'
+            borderTop: '1px solid rgba(179, 38, 30, 0.18)'
           }}>
             <button
               onClick={() => setIsEditing(!isEditing)}

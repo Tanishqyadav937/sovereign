@@ -253,7 +253,7 @@ Status: Pending Er. R. Sharma signature.`
                     padding: '0.2rem 0.6rem',
                     borderRadius: '9999px',
                     backgroundColor: 'var(--color-amber-tint)',
-                    border: '1px solid rgba(194, 102, 27, 0.2)',
+                    border: '1px solid rgba(42, 92, 224, 0.2)',
                     marginBottom: '0.75rem',
                     fontSize: '0.72rem',
                     fontWeight: 600,

@@ -74,8 +74,8 @@ Running cdu_pressure_model.py inside isolated cgroup sandbox...
           padding: '0.4rem 0.85rem',
           borderRadius: '9999px',
           backgroundColor: '#2A241F',
-          border: '1px solid #D97B2E',
-          color: '#D97B2E',
+          border: '1px solid #2A5CE0',
+          color: '#2A5CE0',
           fontSize: '0.78rem',
           fontWeight: 600
         }} className="font-mono">
@@ -104,7 +104,7 @@ Running cdu_pressure_model.py inside isolated cgroup sandbox...
             justifyContent: 'space-between'
           }}>
             <div style={{ fontSize: '0.8rem', fontWeight: 600, color: '#F4EFEA', display: 'flex', alignItems: 'center', gap: '0.4rem' }} className="font-mono">
-              <Terminal size={14} color="#D97B2E" /> cdu_pressure_model.py
+              <Terminal size={14} color="#2A5CE0" /> cdu_pressure_model.py
             </div>
 
             <button
@@ -158,7 +158,7 @@ Running cdu_pressure_model.py inside isolated cgroup sandbox...
             <div style={{ fontSize: '0.8rem', fontWeight: 600, color: '#F4EFEA' }} className="font-mono">
               Execution Output & Test Verification
             </div>
-            <span style={{ fontSize: '0.7rem', color: '#8AA754', fontWeight: 600 }} className="font-mono">
+            <span style={{ fontSize: '0.7rem', color: '#1E7D4F', fontWeight: 600 }} className="font-mono">
               ✓ Exit Code: 0
             </span>
           </div>
@@ -185,7 +185,7 @@ Running cdu_pressure_model.py inside isolated cgroup sandbox...
                 borderRadius: '6px',
                 backgroundColor: 'rgba(138, 167, 84, 0.15)',
                 border: '1px solid rgba(138, 167, 84, 0.3)',
-                color: '#8AA754',
+                color: '#1E7D4F',
                 fontSize: '0.72rem',
                 fontWeight: 600
               }} className="font-mono">
@@ -200,7 +200,7 @@ Running cdu_pressure_model.py inside isolated cgroup sandbox...
             flex: 1,
             padding: '1rem',
             backgroundColor: '#1C1916',
-            color: '#D97B2E',
+            color: '#2A5CE0',
             fontSize: '0.82rem',
             fontFamily: 'var(--font-mono)',
             lineHeight: 1.55,

@@ -117,8 +117,7 @@ export const Sidebar: React.FC<SidebarProps> = ({ currentView, onNavigate, pendi
                     fontWeight: isActive ? 600 : 500,
                     fontSize: '0.88rem',
                     cursor: 'pointer',
-                    transition: 'all 150ms ease',
-                    borderLeft: isActive ? '3px solid var(--color-amber-primary)' : '3px solid transparent',
+                    transition: 'background-color 150ms ease, color 150ms ease',
                     textAlign: 'left'
                   }}
                 >

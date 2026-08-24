@@ -50,7 +50,7 @@ export const EgressGraph: React.FC = () => {
 
       // WAN Egress Baseline (Constant ZERO at bottom margin)
       const zeroY = height - 35;
-      ctx.strokeStyle = '#6E8B3D'; // Warm olive green line
+      ctx.strokeStyle = '#1E7D4F'; // Warm olive green line
       ctx.lineWidth = 2;
       ctx.beginPath();
 
@@ -64,12 +64,12 @@ export const EgressGraph: React.FC = () => {
       ctx.stroke();
 
       // Zero Line Highlight Banner
-      ctx.fillStyle = 'rgba(110, 139, 61, 0.08)';
+      ctx.fillStyle = 'rgba(30, 125, 79, 0.08)';
       ctx.fillRect(0, zeroY, width, height - zeroY);
 
       // Draw Zero Outbound Indicator Text on Canvas
       ctx.font = '12px "JetBrains Mono", monospace';
-      ctx.fillStyle = '#6E8B3D';
+      ctx.fillStyle = '#1E7D4F';
       ctx.fillText('✓ WAN EGRESS: 0 OUTBOUND BYTES/SEC [AIR-GAPPED HIGHWAY]', 16, 26);
 
       ctx.fillStyle = '#8E8274';
@@ -106,8 +106,8 @@ export const EgressGraph: React.FC = () => {
           <div style={{
             padding: '0.35rem',
             borderRadius: '6px',
-            backgroundColor: 'rgba(110, 139, 61, 0.2)',
-            color: '#8AA754'
+            backgroundColor: 'rgba(30, 125, 79, 0.2)',
+            color: '#1E7D4F'
           }}>
             <ShieldCheck size={18} />
           </div>
@@ -145,15 +145,15 @@ export const EgressGraph: React.FC = () => {
       }}>
         <div>
           <div style={{ color: '#8E8274', fontSize: '0.7rem' }}>WAN OUTBOUND TRAFFIC</div>
-          <div style={{ color: '#8AA754', fontWeight: 700, fontSize: '0.95rem' }}>0.00 B/s (0 pps)</div>
+          <div style={{ color: '#1E7D4F', fontWeight: 700, fontSize: '0.95rem' }}>0.00 B/s (0 pps)</div>
         </div>
         <div>
           <div style={{ color: '#8E8274', fontSize: '0.7rem' }}>IPC LOOPBACK SPEED</div>
-          <div style={{ color: '#D97B2E', fontWeight: 600, fontSize: '0.95rem' }}>{internalBps} KB/s</div>
+          <div style={{ color: '#2A5CE0', fontWeight: 600, fontSize: '0.95rem' }}>{internalBps} KB/s</div>
         </div>
         <div>
           <div style={{ color: '#8E8274', fontSize: '0.7rem' }}>BLOCK DEVICE INTEGRITY</div>
-          <div style={{ color: '#8AA754', fontWeight: 600, fontSize: '0.95rem' }}>SHA-256 Verified</div>
+          <div style={{ color: '#1E7D4F', fontWeight: 600, fontSize: '0.95rem' }}>SHA-256 Verified</div>
         </div>
         <div>
           <div style={{ color: '#8E8274', fontSize: '0.7rem' }}>SESSION PACKET AUDITS</div>

@@ -99,7 +99,7 @@ export const TopNav: React.FC<TopNavProps> = ({ currentView, onNavigate }) => {
             padding: '0.35rem 0.75rem',
             borderRadius: '9999px',
             backgroundColor: 'var(--color-olive-tint)',
-            border: '1px solid rgba(110, 139, 61, 0.4)',
+            border: '1px solid rgba(30, 125, 79, 0.35)',
             cursor: 'pointer',
             transition: 'all 150ms ease'
           }}

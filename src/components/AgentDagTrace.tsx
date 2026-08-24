@@ -89,9 +89,8 @@ export const AgentDagTrace: React.FC<AgentDagTraceProps> = ({ nodes }) => {
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
-                zIndex: 2,
-                boxShadow: isExecuting ? '0 0 12px rgba(194, 102, 27, 0.4)' : 'none'
-              }} className={isExecuting ? 'animate-pulse-amber' : ''}>
+                zIndex: 2
+              }}>
                 {isComplete && <CheckCircle2 size={16} color="var(--color-olive)" />}
                 {isExecuting && <Loader2 size={16} color="var(--color-amber-primary)" className="animate-spin" />}
                 {isReview && <ShieldCheck size={16} color="var(--color-terracotta)" />}

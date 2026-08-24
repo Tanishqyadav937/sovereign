@@ -74,7 +74,7 @@ export const AuditView: React.FC = () => {
       <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', borderBottom: '1px solid #3E362F', paddingBottom: '1rem' }}>
         <div>
           <div style={{ display: 'flex', alignItems: 'center', gap: '0.6rem' }}>
-            <div style={{ padding: '0.4rem', borderRadius: '8px', backgroundColor: 'rgba(110, 139, 61, 0.2)', color: '#8AA754' }}>
+            <div style={{ padding: '0.4rem', borderRadius: '8px', backgroundColor: 'rgba(30, 125, 79, 0.2)', color: '#1E7D4F' }}>
               <ShieldCheck size={24} />
             </div>
             <div>
@@ -112,7 +112,7 @@ export const AuditView: React.FC = () => {
         }}>
           <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '1rem' }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-              <Hash size={18} color="#D97B2E" />
+              <Hash size={18} color="#2A5CE0" />
               <h3 style={{ fontSize: '1rem', color: '#F4EFEA' }}>
                 Tamper-Evident SHA-256 Audit Ledger
               </h3>
@@ -133,10 +133,10 @@ export const AuditView: React.FC = () => {
               }}>
                 <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '0.35rem' }}>
                   <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-                    <span style={{ color: '#D97B2E', fontWeight: 700 }}>{block.id}</span>
+                    <span style={{ color: '#2A5CE0', fontWeight: 700 }}>{block.id}</span>
                     <span style={{ color: '#F4EFEA', fontWeight: 600 }}>{block.event}</span>
                   </div>
-                  <span style={{ color: '#8AA754', fontWeight: 600, display: 'flex', alignItems: 'center', gap: '0.25rem' }}>
+                  <span style={{ color: '#1E7D4F', fontWeight: 600, display: 'flex', alignItems: 'center', gap: '0.25rem' }}>
                     <CheckCircle2 size={12} /> {block.status}
                   </span>
                 </div>
@@ -161,12 +161,12 @@ export const AuditView: React.FC = () => {
         }}>
           <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '1rem' }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-              <Key size={18} color="#8AA754" />
+              <Key size={18} color="#1E7D4F" />
               <h3 style={{ fontSize: '1rem', color: '#F4EFEA' }}>
                 Model Weight Checksums
               </h3>
             </div>
-            <span style={{ fontSize: '0.72rem', color: '#8AA754' }}>
+            <span style={{ fontSize: '0.72rem', color: '#1E7D4F' }}>
               4 Models Verified
             </span>
           </div>
@@ -185,7 +185,7 @@ export const AuditView: React.FC = () => {
                   SHA256: {m.hash}
                 </div>
                 <div style={{ display: 'flex', justifyContent: 'flex-end', marginTop: '0.3rem' }}>
-                  <span style={{ color: '#8AA754', fontSize: '0.68rem', fontWeight: 700 }}>
+                  <span style={{ color: '#1E7D4F', fontSize: '0.68rem', fontWeight: 700 }}>
                     ✓ Weight Integrity Confirmed
                   </span>
                 </div>
