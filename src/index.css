@@ -1,0 +1,301 @@
+/* Sovereign On-Premise Agentic AI Workbench - Ultra Warm & Soft Industrial Design Tokens */
+
+:root {
+  /* Luminous Warm Palette (Soft Cream, Warm Bone & Rich Amber) */
+  --bg-primary: #FBF7F0;
+  --bg-secondary: #F4EBE0;
+  --surface-sand: #EEE3D2;
+  --surface-grey: #E5D8C6;
+  --surface-card: #FAF4EB;
+  --border-subtle: #E8DCCB;
+  --border-strong: #D5C4AE;
+
+  /* Soft Warm Gradient Surface Token */
+  --bg-card-gradient: linear-gradient(145deg, #FCF8F3 0%, #F5ECE1 100%);
+  --bg-sand-gradient: linear-gradient(135deg, #F3E9DA 0%, #E9DDCB 100%);
+
+  /* Accent Colors (Rich Amber & Terracotta) */
+  --color-amber-primary: #C2661B;
+  --color-amber-hover: #D97828;
+  --color-amber-light: #F9EFE4;
+  --color-amber-tint: rgba(194, 102, 27, 0.12);
+
+  --color-terracotta: #A8462F;
+  --color-terracotta-light: #FBEFEA;
+  --color-terracotta-tint: rgba(168, 70, 47, 0.12);
+
+  --color-olive: #6E8B3D;
+  --color-olive-light: #F1F6EA;
+  --color-olive-tint: rgba(110, 139, 61, 0.14);
+
+  --color-grey-tag: #8C8070;
+  --color-grey-tag-bg: #EAE2D4;
+
+  /* Typography Colors */
+  --text-main: #2C2621;
+  --text-secondary: #695E53;
+  --text-muted: #968A7A;
+  --text-inverse: #FAF4EB;
+
+  /* Fonts */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-serif: 'Source Serif 4', Georgia, serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  /* Soft Shadows */
+  --shadow-sm: 0 4px 12px rgba(60, 45, 30, 0.04), 0 1px 3px rgba(60, 45, 30, 0.02);
+  --shadow-md: 0 8px 24px rgba(60, 45, 30, 0.07), 0 2px 8px rgba(60, 45, 30, 0.03);
+  --shadow-lg: 0 16px 40px rgba(60, 45, 30, 0.11), 0 4px 12px rgba(60, 45, 30, 0.05);
+  --shadow-amber: 0 6px 22px rgba(194, 102, 27, 0.28);
+
+  /* Soft Curved Radii */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --radius-pill: 9999px;
+}
+
+[data-theme='dark'] {
+  /* Warm Dark Theme (Deep Espresso & Soft Charcoal) */
+  --bg-primary: #231F1B;
+  --bg-secondary: #1C1916;
+  --surface-sand: #2C2621;
+  --surface-grey: #362F29;
+  --surface-card: #2B2520;
+  --border-subtle: #3E362F;
+  --border-strong: #54493F;
+  --bg-card-gradient: linear-gradient(145deg, #2D2722 0%, #241F1A 100%);
+  --bg-sand-gradient: linear-gradient(135deg, #332B25 0%, #27211C 100%);
+
+  --color-amber-primary: #D97B2E;
+  --color-amber-hover: #E88C3E;
+  --color-amber-light: #3A2A1E;
+  --color-amber-tint: rgba(217, 123, 46, 0.18);
+
+  --color-terracotta: #C85940;
+  --color-terracotta-light: #3D231D;
+  --color-terracotta-tint: rgba(200, 89, 64, 0.2);
+
+  --color-olive: #8AA754;
+  --color-olive-light: #28331A;
+  --color-olive-tint: rgba(138, 167, 84, 0.2);
+
+  --color-grey-tag: #A39686;
+  --color-grey-tag-bg: #38312A;
+
+  --text-main: #F4EFEA;
+  --text-secondary: #C4B9AA;
+  --text-muted: #8E8274;
+  --text-inverse: #231F1B;
+
+  --shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.25);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.35);
+  --shadow-lg: 0 16px 40px rgba(0, 0, 0, 0.45);
+  --shadow-amber: 0 6px 24px rgba(217, 123, 46, 0.35);
+}
+
+/* Reset & Base Styles */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bg-primary);
+  color: var(--text-main);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: background-color 250ms ease, color 250ms ease;
+  overflow-x: hidden;
+}
+
+/* Smooth custom scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-secondary);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-amber-primary);
+}
+
+/* Base Typography Helpers */
+h1, h2, h3, .font-serif {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  letter-spacing: -0.012em;
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+}
+
+/* Custom Soft Component Utility Classes */
+.btn-primary {
+  background: linear-gradient(135deg, var(--color-amber-primary) 0%, var(--color-amber-hover) 100%);
+  color: #FFFFFF;
+  border: 1px solid var(--color-amber-primary);
+  border-radius: var(--radius-pill);
+  padding: 0.65rem 1.35rem;
+  font-size: 0.88rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: all 200ms cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: var(--shadow-sm);
+}
+
+.btn-primary:hover {
+  box-shadow: var(--shadow-amber);
+  transform: translateY(-1.5px);
+  filter: brightness(1.04);
+}
+
+.btn-secondary {
+  background-color: var(--surface-card);
+  color: var(--text-main);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-pill);
+  padding: 0.65rem 1.25rem;
+  font-size: 0.88rem;
+  font-weight: 500;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: all 200ms cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: var(--shadow-sm);
+}
+
+.btn-secondary:hover {
+  background-color: var(--surface-sand);
+  border-color: var(--color-amber-primary);
+  color: var(--color-amber-primary);
+  transform: translateY(-1px);
+}
+
+.btn-terracotta {
+  background: linear-gradient(135deg, var(--color-terracotta) 0%, #B84D35 100%);
+  color: #FFFFFF;
+  border: 1px solid var(--color-terracotta);
+  border-radius: var(--radius-pill);
+  padding: 0.65rem 1.35rem;
+  font-size: 0.88rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: all 200ms cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: var(--shadow-sm);
+}
+
+.btn-terracotta:hover {
+  box-shadow: 0 6px 20px rgba(168, 70, 47, 0.32);
+  transform: translateY(-1.5px);
+}
+
+/* Soft Warm Card Containers with Gradient Texture */
+.card-warm {
+  background: var(--bg-card-gradient);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 1.35rem;
+  box-shadow: var(--shadow-sm);
+  transition: all 220ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.card-warm:hover {
+  border-color: var(--border-strong);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+
+/* Soft Rounded Status Chips */
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.3rem 0.75rem;
+  border-radius: var(--radius-pill);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.015em;
+  transition: all 180ms ease;
+}
+
+.chip-amber {
+  background-color: var(--color-amber-light);
+  color: var(--color-amber-primary);
+  border: 1px solid rgba(194, 102, 27, 0.22);
+}
+
+.chip-olive {
+  background-color: var(--color-olive-light);
+  color: var(--color-olive);
+  border: 1px solid rgba(110, 139, 61, 0.25);
+}
+
+.chip-terracotta {
+  background-color: var(--color-terracotta-light);
+  color: var(--color-terracotta);
+  border: 1px solid rgba(168, 70, 47, 0.25);
+}
+
+.chip-grey {
+  background-color: var(--color-grey-tag-bg);
+  color: var(--color-grey-tag);
+  border: 1px solid var(--border-subtle);
+}
+
+/* Soft Amber Glow Pulse Animation */
+@keyframes pulse-amber {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(194, 102, 27, 0.35);
+    opacity: 1;
+  }
+  50% {
+    box-shadow: 0 0 0 12px rgba(194, 102, 27, 0);
+    opacity: 0.8;
+  }
+}
+
+.animate-pulse-amber {
+  animation: pulse-amber 2.2s infinite ease-in-out;
+}
+
+@keyframes pulse-green {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.55;
+    transform: scale(1.18);
+  }
+}
+
+.animate-pulse-green {
+  animation: pulse-green 2.5s infinite ease-in-out;
+}
+
+/* Soft Luminous Warm Mesh Background */
+.warm-mesh-bg {
+  background: radial-gradient(circle at 15% 15%, rgba(194, 102, 27, 0.09) 0%, transparent 45%),
+              radial-gradient(circle at 85% 85%, rgba(168, 70, 47, 0.07) 0%, transparent 50%),
+              radial-gradient(circle at 50% 40%, rgba(110, 139, 61, 0.05) 0%, transparent 55%),
+              var(--bg-primary);
+}
